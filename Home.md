@@ -7,5 +7,3 @@ Welcome to the CBECC wiki!
 ## [[Software Limitations and Issues]]
 
 ## [[Resources]]
-
-## [[Software Archive]]
