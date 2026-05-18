@@ -1,9 +1,9 @@
-# CBECC Release(s) Statistics
+# Download Statistics
 
-Last updated: 2026-05-18 18:04 UTC
+Last updated: 2026-05-18 18:06 UTC
 
 <details>
-  <summary><strong>2025.3.0 Peak Cooling RV</strong></summary>
+  <summary><strong>2025.3.0 Peak Cooling RV</strong></summary> 
 
 **Published:** 2026-05-14T21:56:00Z
 
@@ -21,7 +21,7 @@ Last updated: 2026-05-18 18:04 UTC
 ---
 
 <details>
-  <summary><strong>2025.2.1.1</strong></summary>
+  <summary><strong>2025.2.1.1</strong></summary> 
 
 **Published:** 2026-05-11T19:35:43Z
 
@@ -39,7 +39,7 @@ Last updated: 2026-05-18 18:04 UTC
 ---
 
 <details>
-  <summary><strong>2025.2.1</strong></summary>
+  <summary><strong>2025.2.1</strong></summary> 
 
 **Published:** 2026-03-26T22:42:18Z
 
@@ -59,7 +59,7 @@ Last updated: 2026-05-18 18:04 UTC
 ---
 
 <details>
-  <summary><strong>2025.2.0.1</strong></summary>
+  <summary><strong>2025.2.0.1</strong></summary> 
 
 **Published:** 2026-03-24T21:24:03Z
 
@@ -74,7 +74,7 @@ Last updated: 2026-05-18 18:04 UTC
 ---
 
 <details>
-  <summary><strong>2025.2.0</strong></summary>
+  <summary><strong>2025.2.0</strong></summary> 
 
 **Published:** 2026-03-24T21:21:42Z
 
