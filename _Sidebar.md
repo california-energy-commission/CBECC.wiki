@@ -3,4 +3,4 @@
 ## [[Submit an Issue]]
 ## [[Software Limitations and Issues]]
 ## [[Resources]]
-## [[CBECC Releases Statistics]]
+## [[CBECC Download Statistics]]
