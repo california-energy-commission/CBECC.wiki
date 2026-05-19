@@ -35,4 +35,6 @@ The process is as follows:
    - The **Baseline Model**  
 3. Both models are reviewed to confirm that all “non-compliant” parameters have been correctly replaced per ACM Reference Manual rules.
 
-**Note:** Sensitivity and Ruleset Implementation Tests can be found under the Assets section for the CBECC releases. Not all CBECC releases will have both the tests available and may be limited to major or minor releases.
+## 3. Documentation
+
+Documentation and model files for the Sensitivity and Ruleset Implementation Tests can be found under the Assets section for the CBECC releases. Not all CBECC releases will have both the tests available and may be limited to major or minor releases.
