@@ -2,6 +2,6 @@
 ## [[Frequently Asked Questions (FAQ)]]
 ## [[Submit an Issue]]
 ## [[Software Limitations and Issues]]
-## [[California-Utility-Allowance-Calculator-(CUAC)]]
+## [[California Utility Allowance Calculator (CUAC)]]
 ## [[Resources]]
 ## [[CBECC Download Statistics]]
