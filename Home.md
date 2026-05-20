@@ -6,7 +6,7 @@ Welcome to the CBECC wiki!
 
 ## [[Software Limitations and Issues]]
 
-## [[California-Utility-Allowance-Calculator-(CUAC)]]
+## [[California Utility Allowance Calculator (CUAC)]]
 
 ## [[Resources]]
 
