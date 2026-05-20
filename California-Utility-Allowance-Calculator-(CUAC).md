@@ -11,3 +11,7 @@ In partnership with the State Treasurer’s Office, the California Energy Commis
 [CUAC Program Information - Office of State Treasurer Website](https://www.treasurer.ca.gov/ctcac/cuac)
 
 ### CBECC- CUAC Software Download: [2025 CBECC-CUAC Latest Release](https://github.com/california-energy-commission/CBECC/releases/latest)
+
+## Resources
+
+[CBECC CUAC Demo Video](CBECC-22_CUAC-BetaDemo-20221108_Captions-Cropped_Vimeo.mp4)
