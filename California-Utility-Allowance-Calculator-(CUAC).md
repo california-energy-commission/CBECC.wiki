@@ -18,4 +18,4 @@ In partnership with the State Treasurer’s Office, the California Energy Commis
 
 ## Resources
 
-[CBECC CUAC Demo Video](CBECC-22_CUAC-BetaDemo-20221108_Captions-Cropped_Vimeo.mp4)
+[CBECC CUAC Demo Video](assets/CBECC-22_CUAC-BetaDemo-20221108_Captions-Cropped_Vimeo.mp4)
