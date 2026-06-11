@@ -1,6 +1,6 @@
 Additional resources related to Title 24 compliance software modeling.
 
-## Tutorial - Getting started with CBECC energy modeling for nonresidential and multifamily
+## Tutorial - CBECC Energy Modeling for Nonresidential and Multifamily
 
 To get started with CBECC a series of tutorials has been developed to help users understand the software workflow. The development of the tutorials has been funded by Southern California Edison (SCE) and other IOU's in the State of California.
 
