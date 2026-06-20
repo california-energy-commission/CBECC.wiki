@@ -1,6 +1,6 @@
 # Download Statistics
 
-Last updated: 2026-06-19 02:41 PDT
+Last updated: 2026-06-20 02:10 PDT
 
 <details>
   <summary><strong>2025.3.0 Peak Cooling RV</strong></summary> 
@@ -10,7 +10,7 @@ Last updated: 2026-06-19 02:41 PDT
 ### Assets
 | Name | Size | Downloads |
 |------|------|-----------|
-| [CBECC_2025.3.0-RV_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0-RV/CBECC_2025.3.0-RV_Setup.exe) | 131.86 MB | 26 |
+| [CBECC_2025.3.0-RV_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0-RV/CBECC_2025.3.0-RV_Setup.exe) | 131.86 MB | 27 |
 | [CBECC_2025_ExampleFiles.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0-RV/CBECC_2025_ExampleFiles.pdf) | .05 MB | 3 |
 | [CBECC_2025_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0-RV/CBECC_2025_QuickStartGuide.pdf) | .13 MB | 5 |
 | [CBECC_2025_UserManual_Nonres-MFam.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0-RV/CBECC_2025_UserManual_Nonres-MFam.pdf) | 7.89 MB | 2 |
@@ -28,7 +28,7 @@ Last updated: 2026-06-19 02:41 PDT
 ### Assets
 | Name | Size | Downloads |
 |------|------|-----------|
-| [CBECC_2025.2.1.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025.2.1.1_Setup.exe) | 131.86 MB | 625 |
+| [CBECC_2025.2.1.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025.2.1.1_Setup.exe) | 131.86 MB | 635 |
 | [CBECC_2025_ExampleFiles.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_ExampleFiles.pdf) | .05 MB | 31 |
 | [CBECC_2025_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_QuickStartGuide.pdf) | .13 MB | 27 |
 | [CBECC_2025_UserManual_Nonres-MFam.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_UserManual_Nonres-MFam.pdf) | 7.89 MB | 25 |
