@@ -1,6 +1,6 @@
 # Download Statistics
 
-Last updated: 2026-07-14 01:48 PDT
+Last updated: 2026-07-15 01:51 PDT
 
 <details>
   <summary><strong>2025.3.0 Peak Cooling RV</strong></summary> 
@@ -28,7 +28,7 @@ Last updated: 2026-07-14 01:48 PDT
 ### Assets
 | Name | Size | Downloads |
 |------|------|-----------|
-| [CBECC_2025.2.1.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025.2.1.1_Setup.exe) | 131.86 MB | 975 |
+| [CBECC_2025.2.1.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025.2.1.1_Setup.exe) | 131.86 MB | 1003 |
 | [CBECC_2025_ExampleFiles.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_ExampleFiles.pdf) | .05 MB | 48 |
 | [CBECC_2025_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_QuickStartGuide.pdf) | .13 MB | 41 |
 | [CBECC_2025_UserManual_Nonres-MFam.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_UserManual_Nonres-MFam.pdf) | 7.89 MB | 33 |
@@ -50,7 +50,7 @@ Last updated: 2026-07-14 01:48 PDT
 | [2025.2.1_SingleFamily_UserManual.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/2025.2.1_SingleFamily_UserManual.pdf) | 6.09 MB | 87 |
 | [CBECC-25_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/CBECC-25_QuickStartGuide.pdf) | .41 MB | 182 |
 | [CBECC-CUAC.2025.2.1.user.guide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/CBECC-CUAC.2025.2.1.user.guide.pdf) | .66 MB | 104 |
-| [CBECC_2025.2.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/CBECC_2025.2.1_Setup.exe) | 132.04 MB | 93 |
+| [CBECC_2025.2.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/CBECC_2025.2.1_Setup.exe) | 132.04 MB | 94 |
 | [Nonresidential-Multifamily-Sensitivity-Tests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/Nonresidential-Multifamily-Sensitivity-Tests.zip) | 4.53 MB | 28 |
 | [Single-Family-TDS-Tests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/Single-Family-TDS-Tests.zip) | 2.37 MB | 41 |
 
@@ -82,7 +82,7 @@ Last updated: 2026-07-14 01:48 PDT
 | Name | Size | Downloads |
 |------|------|-----------|
 | [CBECC-25_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/CBECC-25_QuickStartGuide.pdf) | .52 MB | 15 |
-| [CBECC_2025.2.0_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/CBECC_2025.2.0_Setup.exe) | 130.27 MB | 65 |
+| [CBECC_2025.2.0_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/CBECC_2025.2.0_Setup.exe) | 130.27 MB | 66 |
 | [NR_MF_Ruleset_Implementation_Tests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/NR_MF_Ruleset_Implementation_Tests.zip) | 1.88 MB | 3 |
 | [NR_MF_SensitivityTests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/NR_MF_SensitivityTests.zip) | 4.54 MB | 2 |
 | [SF_TDS.set.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/SF_TDS.set.zip) | 1.68 MB | 2 |
