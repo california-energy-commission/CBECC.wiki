@@ -1,6 +1,6 @@
 # Download Statistics
 
-Last updated: 2026-08-02 01:51 PDT
+Last updated: 2026-08-03 02:12 PDT
 
 <details>
   <summary><strong>2025.3.0 Peak Cooling RV</strong></summary> 
@@ -28,7 +28,7 @@ Last updated: 2026-08-02 01:51 PDT
 ### Assets
 | Name | Size | Downloads |
 |------|------|-----------|
-| [CBECC_2025.2.1.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025.2.1.1_Setup.exe) | 131.86 MB | 1274 |
+| [CBECC_2025.2.1.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025.2.1.1_Setup.exe) | 131.86 MB | 1278 |
 | [CBECC_2025_ExampleFiles.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_ExampleFiles.pdf) | .05 MB | 63 |
 | [CBECC_2025_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_QuickStartGuide.pdf) | .13 MB | 56 |
 | [CBECC_2025_UserManual_Nonres-MFam.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_UserManual_Nonres-MFam.pdf) | 7.89 MB | 46 |
@@ -67,7 +67,7 @@ Last updated: 2026-08-02 01:51 PDT
 | Name | Size | Downloads |
 |------|------|-----------|
 | [CBECC-25.2.0.1_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0.1/CBECC-25.2.0.1_QuickStartGuide.pdf) | .52 MB | 18 |
-| [CBECC_2025.2.0.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0.1/CBECC_2025.2.0.1_Setup.exe) | 130.32 MB | 41 |
+| [CBECC_2025.2.0.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0.1/CBECC_2025.2.0.1_Setup.exe) | 130.32 MB | 42 |
 
 </details>
 
