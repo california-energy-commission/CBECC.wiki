@@ -8,8 +8,8 @@ Welcome to the CBECC wiki!
 
 ## [[California Utility Allowance Calculator (CUAC)]]
 
-## [[Resources]]
-
 ## [[Third Party Compliance Software]]
+
+## [[Resources]]
 
 ## [[References]]
