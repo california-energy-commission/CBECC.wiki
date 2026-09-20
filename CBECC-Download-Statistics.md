@@ -1,6 +1,6 @@
 # Download Statistics
 
-Last updated: 2026-09-19 01:17 PDT
+Last updated: 2026-09-20 01:18 PDT
 
 <details>
   <summary><strong>2025.3.0-RC</strong></summary> 
@@ -64,7 +64,7 @@ Last updated: 2026-09-19 01:17 PDT
 ### Assets
 | Name | Size | Downloads |
 |------|------|-----------|
-| [CBECC_2025.2.1.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025.2.1.1_Setup.exe) | 131.86 MB | 1947 |
+| [CBECC_2025.2.1.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025.2.1.1_Setup.exe) | 131.86 MB | 1950 |
 | [CBECC_2025_ExampleFiles.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_ExampleFiles.pdf) | .05 MB | 100 |
 | [CBECC_2025_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_QuickStartGuide.pdf) | .13 MB | 88 |
 | [CBECC_2025_UserManual_Nonres-MFam.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1.1/CBECC_2025_UserManual_Nonres-MFam.pdf) | 7.89 MB | 73 |
@@ -88,7 +88,7 @@ Last updated: 2026-09-19 01:17 PDT
 | [CBECC-CUAC.2025.2.1.user.guide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/CBECC-CUAC.2025.2.1.user.guide.pdf) | .66 MB | 126 |
 | [CBECC_2025.2.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/CBECC_2025.2.1_Setup.exe) | 132.04 MB | 184 |
 | [Nonresidential-Multifamily-Sensitivity-Tests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/Nonresidential-Multifamily-Sensitivity-Tests.zip) | 4.53 MB | 33 |
-| [Single-Family-TDS-Tests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/Single-Family-TDS-Tests.zip) | 2.37 MB | 48 |
+| [Single-Family-TDS-Tests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.1/Single-Family-TDS-Tests.zip) | 2.37 MB | 52 |
 
 </details>
 
