@@ -1,4 +1,4 @@
-
+Welcome to CBECC Wiki!
 
 ## [[Frequently Asked Questions (FAQ)]]
 
