@@ -1,6 +1,6 @@
 # Download Statistics
 
-Last updated: 2026-12-17 00:11 PST
+Last updated: 2026-12-18 00:10 PST
 
 <details>
   <summary><strong>2025.3.0.1</strong></summary> 
@@ -10,9 +10,9 @@ Last updated: 2026-12-17 00:11 PST
 ### Assets
 | Name | Size | Downloads |
 |------|------|-----------|
-| [CBECC_2025.3.0.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0.1/CBECC_2025.3.0.1_Setup.exe) | 130.81 MB | 1298 |
-| [CBECC_2025_ExampleFiles.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0.1/CBECC_2025_ExampleFiles.pdf) | .18 MB | 86 |
-| [CBECC_2025_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0.1/CBECC_2025_QuickStartGuide.pdf) | .13 MB | 103 |
+| [CBECC_2025.3.0.1_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0.1/CBECC_2025.3.0.1_Setup.exe) | 130.81 MB | 1343 |
+| [CBECC_2025_ExampleFiles.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0.1/CBECC_2025_ExampleFiles.pdf) | .18 MB | 92 |
+| [CBECC_2025_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0.1/CBECC_2025_QuickStartGuide.pdf) | .13 MB | 106 |
 
 </details>
 
@@ -32,12 +32,12 @@ Last updated: 2026-12-17 00:11 PST
 | [App3B_Detailed_CIBD25.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/App3B_Detailed_CIBD25.zip) | 1.08 MB | 9 |
 | [App3B_Simplified_CIBD25.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/App3B_Simplified_CIBD25.zip) | .94 MB | 12 |
 | [Appendix.3A_2025.3.0.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/Appendix.3A_2025.3.0.zip) | 1.30 MB | 11 |
-| [Appendix.3B_DetailedGeometry_2025.3.0.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/Appendix.3B_DetailedGeometry_2025.3.0.zip) | .65 MB | 7 |
+| [Appendix.3B_DetailedGeometry_2025.3.0.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/Appendix.3B_DetailedGeometry_2025.3.0.zip) | .65 MB | 8 |
 | [Appendix.3B_SimplifiedGeometry_2025.3.0.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/Appendix.3B_SimplifiedGeometry_2025.3.0.zip) | .64 MB | 11 |
-| [CBECC_2025.3.0_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/CBECC_2025.3.0_Setup.exe) | 130.82 MB | 524 |
+| [CBECC_2025.3.0_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/CBECC_2025.3.0_Setup.exe) | 130.82 MB | 529 |
 | [CBECC_2025_ExampleFiles.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/CBECC_2025_ExampleFiles.pdf) | .18 MB | 26 |
 | [CBECC_2025_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/CBECC_2025_QuickStartGuide.pdf) | .13 MB | 16 |
-| [Single-Family-TDS-Tests_2025.3.0.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/Single-Family-TDS-Tests_2025.3.0.zip) | 2.28 MB | 27 |
+| [Single-Family-TDS-Tests_2025.3.0.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.3.0/Single-Family-TDS-Tests_2025.3.0.zip) | 2.28 MB | 28 |
 
 </details>
 
@@ -159,7 +159,7 @@ Last updated: 2026-12-17 00:11 PST
 | Name | Size | Downloads |
 |------|------|-----------|
 | [CBECC-25_QuickStartGuide.pdf](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/CBECC-25_QuickStartGuide.pdf) | .52 MB | 38 |
-| [CBECC_2025.2.0_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/CBECC_2025.2.0_Setup.exe) | 130.27 MB | 169 |
+| [CBECC_2025.2.0_Setup.exe](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/CBECC_2025.2.0_Setup.exe) | 130.27 MB | 170 |
 | [NR_MF_Ruleset_Implementation_Tests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/NR_MF_Ruleset_Implementation_Tests.zip) | 1.88 MB | 9 |
 | [NR_MF_SensitivityTests.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/NR_MF_SensitivityTests.zip) | 4.54 MB | 4 |
 | [SF_TDS.set.zip](https://github.com/california-energy-commission/CBECC/releases/download/2025.2.0/SF_TDS.set.zip) | 1.68 MB | 7 |
